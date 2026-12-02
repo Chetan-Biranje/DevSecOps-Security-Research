@@ -1,6 +1,7 @@
 """New AI-assisted offline synthetic regression example; not recovered research evidence."""
 import unittest
 
+
 def release_allowed(checks):
     required = {"unit_tests","static_analysis","dependency_review","secret_scan"}
     return all(checks.get(name) == "pass" for name in required)
